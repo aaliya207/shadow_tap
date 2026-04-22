@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Local config and generated sender state
+morse_sender_config.json
+
+# Android build outputs
+android_receiver_app/.gradle/
+android_receiver_app/app/build/
+android_receiver_app/app-debug.apk
+android_toolchain/
+
+# IDE and OS clutter
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini

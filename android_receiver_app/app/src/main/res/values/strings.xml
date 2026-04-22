@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Morse Receiver</string>
+    <string name="qr_code_description">QR code for the receiver URL</string>
+</resources>
