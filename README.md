@@ -76,30 +76,6 @@ The long-term plan is to move this into a compact powder case with:
 - a saved receiver target
 - a phone app for setup and notifications
 
-## Shopping List
-
-See [SHOPPING_LIST.md](SHOPPING_LIST.md).
-
-## GitHub Push
-
-If this folder is a fresh local repo, the usual push flow is:
-
-```powershell
-git init
-git add .
-git commit -m "Initial Shadow Tap prototype"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO.git
-git push -u origin main
-```
-
-If you already created the GitHub repo and just cloned it, you usually only need:
-
-```powershell
-git add .
-git commit -m "Update Shadow Tap prototype"
-git push
-```
 
 ## Notes
 
